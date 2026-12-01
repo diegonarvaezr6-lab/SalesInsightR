@@ -1,0 +1,16 @@
+Package: SalesInsightR
+Title: Sales Data Analysis and Business Insights
+Version: 0.1.0
+Authors@R:
+    person("Diego", "Narvaez",
+           email = "diegonarvaezr6@gmail.com",
+           role = c("aut", "cre"))
+Description: Provides tools for cleaning sales data, calculating revenue
+    and profit, identifying top-performing products, analyzing sales
+    trends, and generating business reports. Designed to help students,
+    data analysts, and small businesses transform raw sales data into
+    actionable business insights.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.1.1
