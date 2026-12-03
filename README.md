@@ -116,3 +116,25 @@ University of South Florida
 
 MIT License
 
+## AI Use Statement
+
+ChatGPT was used as an AI-assisted development tool
+throughout the creation of SalesInsightR. It provided
+guidance with R programming, function development,
+error handling, debugging, documentation, unit testing,
+and README organization.
+
+My contributions included defining the purpose of the
+package, implementing the code in RStudio, testing
+individual functions, verifying analytical results,
+generating the sample dataset, and validating the
+package through R CMD Check.
+
+I also managed version control using Git, published
+the package on GitHub, created the v0.1.0 release,
+and verified that the package could be successfully
+installed and used from GitHub.
+
+I reviewed the AI-generated suggestions and take
+responsibility for the final implementation and
+functionality of SalesInsightR.
