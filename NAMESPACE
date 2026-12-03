@@ -3,6 +3,7 @@
 S3method(print,sales_report)
 export(calculate_profit)
 export(clean_sales)
+export(plot_sales)
 export(sales_summary)
 export(sales_trend)
 export(top_products)
