@@ -13,6 +13,8 @@ Description: Provides tools for cleaning sales data, calculating revenue
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 8.1.1
 URL: https://github.com/diegonarvaezr6-lab/SalesInsightR
 BugReports: https://github.com/diegonarvaezr6-lab/SalesInsightR/issues
+Config/roxygen2/version: 8.1.1
+Imports: 
+    stats
