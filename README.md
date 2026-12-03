@@ -1,25 +1,118 @@
-
 # SalesInsightR
 
-<!-- badges: start -->
-<!-- badges: end -->
+An R package for sales analytics, business intelligence,
+and financial performance reporting.
 
-The goal of SalesInsightR is to ...
+## Overview
+
+SalesInsightR provides tools for cleaning sales data,
+calculating profitability, identifying top-performing
+products, and visualizing monthly sales trends.
+
+## Features
+
+- Sales data cleaning
+- Revenue, cost, and profit calculations
+- Business performance indicators (KPIs)
+- Product performance rankings
+- Monthly sales trend analysis
+- Sales performance visualization
+- Built-in dataset with 500 simulated retail transactions
+- Automated unit testing
+- Custom S3 sales report class
 
 ## Installation
 
-You can install the development version of SalesInsightR like so:
+Install the development version from GitHub:
 
-``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+```r
+install.packages("remotes")
+
+remotes::install_github(
+  "diegonarvaezr6-lab/SalesInsightR"
+)
 ```
 
-## Example
+## Quick Start
 
-This is a basic example which shows you how to solve a common problem:
-
-``` r
+```r
 library(SalesInsightR)
-## basic example code
+
+data(sales_data)
+
+cleaned_data <- clean_sales(sales_data)
+
+calculate_profit(cleaned_data)
+
+sales_summary(cleaned_data)
+
+top_products(cleaned_data, n = 5)
+
+sales_trend(cleaned_data)
+
+plot_sales(cleaned_data)
 ```
+
+## Sales Performance Visualization
+
+Monthly revenue and profit trends based on
+500 simulated retail transactions.
+
+![Monthly Sales Performance](man/figures/sales-performance.png)
+ 
+## Available Functions
+
+| Function | Description |
+|---|---|
+| clean_sales() | Remove duplicates and missing values |
+| calculate_profit() | Calculate revenue, cost, and profit |
+| sales_summary() | Generate a business performance report |
+| top_products() | Rank products by revenue |
+| sales_trend() | Analyze monthly sales performance |
+| plot_sales() | Visualize revenue and profit trends |
+
+## Sample Dataset
+
+The package includes a synthetic retail sales dataset
+containing 500 transactions and 7 variables:
+
+- transaction_id
+- date
+- product
+- region
+- quantity
+- price
+- cost
+
+## Quality Assurance
+
+The package includes automated unit tests using testthat.
+
+R CMD Check results:
+
+- 0 Errors
+- 0 Warnings
+- 0 Notes
+
+## Technologies
+
+- R
+- RStudio
+- Git and GitHub
+- devtools
+- roxygen2
+- testthat
+- S3 Object-Oriented Programming
+
+## Author
+
+Diego Narvaez
+
+Information Science | Data Science & Analytics
+
+University of South Florida
+
+## License
+
+MIT License
 
